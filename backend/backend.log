@@ -1,0 +1,80 @@
+
+> e-commerce-backend@1.0.0 start:dev
+> nest start --watch
+
+[2J[3J[H[[90m12:03:41 AM[0m] Starting compilation in watch mode...
+
+[96msrc/auth/strategies/jwt.strategy.ts[0m:[93m9[0m:[93m11[0m - [91merror[0m[90m TS2345: [0mArgument of type '[{ jwtFromRequest: JwtFromRequestFunction<any>; secretOrKey: string | undefined; }]' is not assignable to parameter of type '[opt: StrategyOptionsWithRequest] | [opt: StrategyOptionsWithoutRequest]'.
+  Type '[{ jwtFromRequest: JwtFromRequestFunction<any>; secretOrKey: string | undefined; }]' is not assignable to type '[opt: StrategyOptionsWithoutRequest]'.
+    Type '{ jwtFromRequest: JwtFromRequestFunction<any>; secretOrKey: string | undefined; }' is not assignable to type 'StrategyOptionsWithoutRequest'.
+      Type '{ jwtFromRequest: JwtFromRequestFunction<any>; secretOrKey: string | undefined; }' is not assignable to type 'Omit<WithSecretOrKey, "secretOrKeyProvider"> & { passReqToCallback?: false | undefined; }'.
+        Type '{ jwtFromRequest: JwtFromRequestFunction<any>; secretOrKey: string | undefined; }' is not assignable to type 'Omit<WithSecretOrKey, "secretOrKeyProvider">'.
+          Types of property 'secretOrKey' are incompatible.
+            Type 'string | undefined' is not assignable to type 'string | Buffer<ArrayBufferLike>'.
+              Type 'undefined' is not assignable to type 'string | Buffer<ArrayBufferLike>'.
+
+[7m 9[0m     super({
+[7m  [0m [91m          ~[0m
+[7m10[0m       jwtFromRequest: ExtractJwt.fromAuthHeaderAsBearerToken(),
+[7m  [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m11[0m       secretOrKey: config.get<string>('JWT_SECRET'),
+[7m  [0m [91m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[7m12[0m     })
+[7m  [0m [91m~~~~~[0m
+
+[96msrc/orders/orders.service.ts[0m:[93m20[0m:[93m22[0m - [91merror[0m[90m TS2345: [0mArgument of type '{ productId: string; quantity: number; price: number; }' is not assignable to parameter of type 'never'.
+
+[7m20[0m       itemsData.push({ productId: item.productId, quantity: item.quantity, price: product.price })
+[7m  [0m [91m                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[[90m12:03:47 AM[0m] Found 2 errors. Watching for file changes.
+
+[2J[3J[H[[90m12:03:55 AM[0m] File change detected. Starting incremental compilation...
+
+[96msrc/orders/orders.service.ts[0m:[93m20[0m:[93m22[0m - [91merror[0m[90m TS2345: [0mArgument of type '{ productId: string; quantity: number; price: number; }' is not assignable to parameter of type 'never'.
+
+[7m20[0m       itemsData.push({ productId: item.productId, quantity: item.quantity, price: product.price })
+[7m  [0m [91m                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[[90m12:03:55 AM[0m] Found 1 error. Watching for file changes.
+
+[2J[3J[H[[90m12:03:58 AM[0m] File change detected. Starting incremental compilation...
+
+[[90m12:03:59 AM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +19ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +8ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mProductsModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCategoriesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mOrdersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/auth}:[39m[38;5;3m +27ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/register, POST} route[39m[38;5;3m +5ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/login, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/auth/me, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mProductsController {/api/products}:[39m[38;5;3m +1ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/products, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/products/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/products, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/products/:id, PUT} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/products/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mCategoriesController {/api/categories}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/categories, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/categories/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/categories, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/categories/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mOrdersController {/api/orders}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/orders, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/orders/my, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/orders, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/orders/:id/status, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 33660  - [39m02/21/2026, 12:04:03 AM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +159ms[39m
+🚀 Server running on http://localhost:4001/api
+📚 Swagger: http://localhost:4001/api/docs
